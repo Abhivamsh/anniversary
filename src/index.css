@@ -1,0 +1,245 @@
+:root {
+  --bg-obsidian: #060208;
+  --bg-maroon-night: #180309;
+  --bg-maroon-deep: #2a0510;
+  --bg-maroon: #430918;
+  --bg-maroon-rich: #5d0f22;
+
+  --gold-antique: #d4af37;
+  --gold-bright: #f7de8a;
+  --gold-soft: rgba(212, 175, 55, 0.35);
+  --gold-border: rgba(212, 175, 55, 0.52);
+
+  --pink-neon: #ff4d8d;
+  --pink-glow: rgba(255, 77, 141, 0.45);
+  --pink-soft: #ff9ec2;
+
+  --jasmine: #fffcf5;
+  --jasmine-cream: #f6ead6;
+  --text-muted: rgba(255, 245, 232, 0.78);
+
+  --font-display: 'Cinzel', 'Cormorant Garamond', Georgia, serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-script: 'Great Vibes', cursive;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --shadow-gold: 0 18px 50px rgba(0, 0, 0, 0.55), 0 0 28px rgba(212, 175, 55, 0.16);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  background-color: var(--bg-obsidian);
+  color: var(--jasmine);
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: var(--bg-obsidian);
+  color: var(--jasmine);
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Reusable Stage / Section Layout (Mobile-first) */
+.stage-section {
+  position: relative;
+  width: 100%;
+  padding: 4.5rem 1rem;
+  scroll-margin-top: 98px;
+  overflow: hidden;
+}
+
+@media (min-width: 769px) {
+  .stage-section {
+    padding: 5.5rem 1.5rem;
+    scroll-margin-top: 68px;
+  }
+}
+
+.stage-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* Smooth gradient progression across the story */
+.theme-intro-to-title {
+  background: linear-gradient(
+    180deg,
+    #060208 0%,
+    #14040e 35%,
+    #290512 75%,
+    #350714 100%
+  );
+}
+
+.theme-maroon-royal {
+  background: radial-gradient(circle at top center, rgba(255, 77, 141, 0.1), transparent 55%),
+    linear-gradient(180deg, #350714 0%, #27040e 50%, #3a0816 100%);
+}
+
+.theme-maroon-gold {
+  background: radial-gradient(circle at 50% 15%, rgba(212, 175, 55, 0.14), transparent 55%),
+    linear-gradient(180deg, #3a0816 0%, #4b0b1c 50%, #2b050f 100%);
+}
+
+.theme-collage-night {
+  background: radial-gradient(circle at center, rgba(255, 77, 141, 0.16), transparent 60%),
+    linear-gradient(180deg, #2b050f 0%, #19030b 50%, #2f0612 100%);
+}
+
+.theme-finale {
+  background: radial-gradient(circle at 50% 25%, rgba(212, 175, 55, 0.22), transparent 60%),
+    radial-gradient(circle at 50% 80%, rgba(255, 77, 141, 0.14), transparent 60%),
+    linear-gradient(180deg, #2f0612 0%, #48091a 48%, #21030b 100%);
+}
+
+/* Section Headers */
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+  margin-bottom: 0.75rem;
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 4vw, 2.85rem);
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0 0 0.75rem;
+  color: var(--jasmine);
+  letter-spacing: 0.04em;
+}
+
+.section-subtitle {
+  font-family: var(--font-serif);
+  font-size: clamp(1.08rem, 2.3vw, 1.38rem);
+  color: var(--jasmine-cream);
+  opacity: 0.9;
+  max-width: 680px;
+  margin: 0 auto;
+  line-height: 1.55;
+}
+
+/* Gold Ornamental Frame & Buttons */
+.ornate-card {
+  position: relative;
+  border-radius: 20px;
+  background: linear-gradient(155deg, rgba(67, 9, 24, 0.88), rgba(29, 4, 12, 0.94));
+  border: 1px solid var(--gold-border);
+  box-shadow: var(--shadow-gold);
+}
+
+.ornate-card::after {
+  content: '';
+  position: absolute;
+  inset: 7px;
+  border-radius: 14px;
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  pointer-events: none;
+}
+
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.85rem 1.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--gold-bright);
+  background: linear-gradient(135deg, #d4af37, #b2871e);
+  color: #1c050a;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  box-shadow: 0 10px 26px rgba(212, 175, 55, 0.28);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(212, 175, 55, 0.42);
+  filter: brightness(1.06);
+}
+
+.btn-gold:active {
+  transform: translateY(0);
+}
+
+.btn-outline-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.72rem 1.35rem;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  background: rgba(24, 3, 9, 0.65);
+  backdrop-filter: blur(10px);
+  color: var(--jasmine);
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.btn-outline-gold:hover {
+  background: rgba(212, 175, 55, 0.16);
+  border-color: var(--gold-bright);
+  color: var(--gold-bright);
+}
+
+.btn-pink-glow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.95rem 2rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 158, 194, 0.75);
+  background: linear-gradient(135deg, #ff4d8d, #c82563);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  box-shadow: 0 0 28px rgba(255, 77, 141, 0.5);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-pink-glow:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 0 38px rgba(255, 77, 141, 0.75);
+}
+
+/* Focus visibility for accessibility */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--gold-bright);
+  outline-offset: 3px;
+}
