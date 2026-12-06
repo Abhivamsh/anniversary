@@ -13,6 +13,7 @@ export function SmartImage({
   style = {},
   onClick,
   aspectRatio = '4 / 3',
+  objectFit = 'cover',
   badgeText,
 }) {
   const [hasError, setHasError] = useState(false);
@@ -90,9 +91,12 @@ export function SmartImage({
         loading="lazy"
         onError={() => setHasError(true)}
         style={{
-          width: '100%',
-          height: '100%',
-          objectFit: 'cover',
+          width: objectFit === 'contain' ? 'auto' : '100%',
+          height: objectFit === 'contain' ? 'auto' : '100%',
+          maxWidth: '100%',
+          maxHeight: objectFit === 'contain' ? '68vh' : '100%',
+          margin: objectFit === 'contain' ? '0 auto' : undefined,
+          objectFit,
           display: 'block',
         }}
       />

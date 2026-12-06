@@ -130,7 +130,9 @@ export function LightboxModal({ item, index, total, hasMultiple, onClose, onPrev
             src={item.src}
             alt={item.title || 'Family memory'}
             label={item.title || 'Add Family Photo'}
-            aspectRatio="16 / 10"
+            aspectRatio="auto"
+            objectFit="contain"
+            style={{ maxHeight: '68vh', width: '100%' }}
           />
 
           {hasMultiple && (

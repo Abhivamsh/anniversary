@@ -72,7 +72,7 @@ button {
 @media (min-width: 769px) {
   .stage-section {
     padding: 5.5rem 1.5rem;
-    scroll-margin-top: 68px;
+    scroll-margin-top: 56px;
   }
 }
 

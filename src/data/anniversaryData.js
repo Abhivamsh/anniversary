@@ -17,7 +17,7 @@ export const anniversaryData = {
   weddingDay: 7,
 
   assets: {
-    finalPhoto: '/assets/final-photo.jpg',
+    finalPhoto: '/assets/final-photo.jpeg',
     music: '/assets/anniversary-music.mp3',
   },
 
@@ -53,16 +53,16 @@ export const anniversaryData = {
     heading: 'Heart of Our Family',
     subtitle: 'Our favourite memories, all together in one heart. Click any photo to see it closer.',
     photos: [
-      { id: 1, src: '/assets/image-1.jpg', title: 'Family Memory 1', caption: 'Add a family photo to display here.' },
-      { id: 2, src: '/assets/image-2.jpg', title: 'Family Memory 2', caption: 'Add a family photo to display here.' },
-      { id: 3, src: '/assets/image-3.jpg', title: 'Family Memory 3', caption: 'Add a family photo to display here.' },
-      { id: 4, src: '/assets/image-4.jpg', title: 'Family Memory 4', caption: 'Add a family photo to display here.' },
-      { id: 5, src: '/assets/image-5.jpg', title: 'Family Memory 5', caption: 'Add a family photo to display here.' },
-      { id: 6, src: '/assets/image-6.jpg', title: 'Family Memory 6', caption: 'Add a family photo to display here.' },
-      { id: 7, src: '/assets/image-7.jpg', title: 'Family Memory 7', caption: 'Add a family photo to display here.' },
-      { id: 8, src: '/assets/image-8.jpg', title: 'Family Memory 8', caption: 'Add a family photo to display here.' },
-      { id: 9, src: '/assets/image-9.jpg', title: 'Family Memory 9', caption: 'Add a family photo to display here.' },
-      { id: 10, src: '/assets/image-10.jpg', title: 'Family Memory 10', caption: 'Add a family photo to display here.' },
+      { id: 1, src: '/assets/image-1.jpeg', title: 'Wedding Invitation', caption: 'Where our family story began — December 7, 2001.' },
+      { id: 2, src: '/assets/image-2.jpeg', title: 'Wedding Day', caption: 'A special moment from your wedding day.' },
+      { id: 3, src: '/assets/image-3.jpeg', title: 'Together at Home', caption: 'Warm smiles and everyday happiness.' },
+      { id: 4, src: '/assets/image-4.jpeg', title: 'Family Moments', caption: 'Growing together with love and care.' },
+      { id: 5, src: '/assets/image-5.jpeg', title: 'Side by Side', caption: 'Always standing together through every season.' },
+      { id: 6, src: '/assets/image-6.jpeg', title: 'Happy Times Together', caption: 'Celebrations filled with family and laughter.' },
+      { id: 7, src: '/assets/image-7.jpeg', title: 'Our Family', caption: 'Blessed to share life with you both.' },
+      { id: 8, src: '/assets/image-8.jpeg', title: 'Special Celebrations', caption: 'Cherished moments we will always remember.' },
+      { id: 9, src: '/assets/image-9.jpeg', title: 'Joyful Gatherings', caption: 'Surrounded by smiles and affection.' },
+      { id: 10, src: '/assets/image-10.jpeg', title: 'Sacred Vows', caption: 'Twenty-five years of love, faith and togetherness.' },
     ],
   },
 

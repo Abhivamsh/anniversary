@@ -431,24 +431,24 @@ export function MandapamCeremonyAnimation({ ceremonyData, parentsTitle, onContin
                 {statusText}
               </span>
 
-              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem' }}>
+              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
                 <button
                   type="button"
                   className="btn-outline-gold"
-                  style={{ padding: '0.35rem 0.78rem', fontSize: '0.78rem' }}
+                  style={{ padding: '0.38rem 0.82rem', fontSize: '0.78rem', whiteSpace: 'nowrap' }}
                   onClick={() => {
                     soundEngine.playSoftClick();
                     setIsPlaying((p) => !p);
                   }}
                 >
                   {isPlaying ? <PauseIcon size={13} /> : <PlayIcon size={13} />}
-                  {isPlaying ? 'Pause' : 'Continue'}
+                  {isPlaying ? 'Pause' : 'Resume'}
                 </button>
 
                 <button
                   type="button"
                   className="btn-outline-gold"
-                  style={{ padding: '0.35rem 0.78rem', fontSize: '0.78rem' }}
+                  style={{ padding: '0.38rem 0.82rem', fontSize: '0.78rem', whiteSpace: 'nowrap' }}
                   onClick={handleReplay}
                 >
                   <ReplayIcon size={13} /> Replay
@@ -458,7 +458,7 @@ export function MandapamCeremonyAnimation({ ceremonyData, parentsTitle, onContin
                   <button
                     type="button"
                     className="btn-gold"
-                    style={{ padding: '0.38rem 0.85rem', fontSize: '0.78rem' }}
+                    style={{ padding: '0.38rem 0.88rem', fontSize: '0.78rem', whiteSpace: 'nowrap' }}
                     onClick={onContinue}
                   >
                     <HeartIcon size={13} /> Continue ↓
